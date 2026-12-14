@@ -7,7 +7,7 @@ public class App {
     }
 
     public static void main(String[] args) {
-        System.out.println("Hello! Jenkins Maven CI Pipeline Demo");
+        System.out.println("Hello from Jenkins! Automatic CI is working.");
         System.out.println("10 + 20 = " + add(10, 20));
     }
 }
